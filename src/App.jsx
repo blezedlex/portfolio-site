@@ -1,6 +1,21 @@
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
+const links = [
+  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
+];
+
 function App() {
   return (
-    <h1 className="text-3xl font-bold text-blue-500">Alex Portfolio Site</h1>
+    <div className="min-h-screen flex flex-col">
+      <Navbar name="Alex Reillo" links={links} />
+      <main className="flex-1 max-w-5xl mx-auto w-full p-4">
+        Content goes here
+      </main>
+      <Footer name="Alex Reillo" />
+    </div>
   );
 }
 
