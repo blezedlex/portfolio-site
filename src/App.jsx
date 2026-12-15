@@ -12,7 +12,7 @@ function App() {
     <div className="min-h-screen flex flex-col">
       <Navbar name="Alex Reillo" links={links} />
       <main className="flex-1 max-w-5xl mx-auto w-full p-4">
-        Content goes here
+        Alex content goes here
       </main>
       <Footer name="Alex Reillo" />
     </div>
