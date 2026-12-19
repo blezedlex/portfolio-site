@@ -1,6 +1,8 @@
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Hero from "./components/Hero";
+import Services from "./components/Services";
+import Projects from "./components/Projects";
 
 const links = [
   { label: "Services", href: "#services" },
@@ -17,7 +19,10 @@ function App() {
           title="React Developer and GHL Automation Specialist"
           subtitle="Hi, I'm Alex. I bring 13 years of virtual assistant experience to every website and workflow I build."
         />
+        <Services />
+        <Projects />
       </main>
+
       <Footer name="Alex Reillo" />
     </div>
   );
