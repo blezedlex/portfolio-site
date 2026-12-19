@@ -7,8 +7,8 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Monthly close checklist",
-    tag: "Accounting",
+    title: "Workshop Reminder Email",
+    tag: "Go High Level",
     description: "Cut close time by 2 days.",
   },
   {
