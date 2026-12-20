@@ -30,7 +30,7 @@ export default function Contact() {
     <section id="projects" className="py-12">
       <h2 className="text-2xl font-bold">Contact</h2>
       <form className="max-w-md w-full" onSubmit={handleSubmit}>
-        <label htmlFor="name" className="block text-sm font-medium p-1">
+        <label htmlFor="name" className="block text-sm font-medium p-1 mt-4">
           Name
         </label>
         <input
@@ -39,7 +39,7 @@ export default function Contact() {
           type="text"
           value={form.name}
           onChange={handleChange}
-          className="mt-1 w-full border rounded-lg px-3 py-1"
+          className="mt-1 w-full border rounded-lg px-3 py-1 mt-4"
         />
         {errors.name && (
           <p className="text-sm text-red-600 mt-1">{errors.name}</p>
@@ -49,22 +49,22 @@ export default function Contact() {
         </label>
         <input
           id="email"
-          email="email"
+          name="email"
           type="email"
           value={form.email}
           onChange={handleChange}
-          className="mt-1 w-full border rounded-lg px-3 py-1"
+          className=" w-full border rounded-lg px-3 py-1 mt-3"
         />
         {errors.email && (
           <p className="text-sm text-red-600 mt-1">{errors.email}</p>
         )}
-        <label htmlFor="message" className="block text-sm font-medium p-1">
+        <label htmlFor="message" className="block text-sm font-medium p-1 mt-4">
           Message
         </label>
         <textarea
           id="message"
-          message="message"
-          type="text"
+          name="message"
+          rows={4}
           value={form.message}
           onChange={handleChange}
           className="mt-1 w-full border rounded-lg px-3 py-1"
@@ -74,10 +74,13 @@ export default function Contact() {
         )}
         <button
           type="submit"
-          className="bg-primary text-white border p-3 rounded-lg"
+          className="bg-primary text-white border p-3 rounded-lg mt-4"
         >
           Submit
         </button>
+        {sent && (
+          <p className="text-green-600 mt-3">Thank you! I will reply soon.</p>
+        )}
       </form>
     </section>
   );
