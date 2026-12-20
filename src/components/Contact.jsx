@@ -28,7 +28,7 @@ export default function Contact() {
 
   return (
     <section id="projects" className="py-12">
-      <h2 className="text-2xl font-bold">Contact Me</h2>
+      <h2 className="text-2xl font-bold">Contact</h2>
       <form className="max-w-md w-full" onSubmit={handleSubmit}>
         <label htmlFor="name" className="block text-sm font-medium p-1">
           Name
