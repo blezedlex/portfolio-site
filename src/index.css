@@ -6,3 +6,5 @@
   --color-tag: #ccfbf1;
   --color-tag-text: #115e59;
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
