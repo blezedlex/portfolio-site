@@ -7,8 +7,9 @@ My freelancer portfolio site: services, projects and a contact form.
 - Tailwind CSS
 - Deployed on Vercel
 
+
 ## Run it locally
 npm install
 npm run dev
 
-Live site: coming soon
+Live site: https://portfolio-site-six-eosin-62.vercel.app/
