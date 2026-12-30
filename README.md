@@ -12,4 +12,4 @@ My freelancer portfolio site: services, projects and a contact form.
 npm install
 npm run dev
 
-Live site: https://portfolio-site-six-eosin-62.vercel.app/
+Live site: https://portfolio-site-project-three.vercel.app/
