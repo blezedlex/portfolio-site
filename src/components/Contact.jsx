@@ -70,7 +70,9 @@ export default function Contact() {
           className="mt-1 w-full border rounded-lg px-3 py-1"
         />
         {errors.message && (
-          <p className="text-sm text-red-600 mt-1">{errors.message}</p>
+          <p className="text-sm text-red-600 dark:text-blue-300 mt-1">
+            {errors.message}
+          </p>
         )}
         <button
           type="submit"
