@@ -1,7 +1,7 @@
 const STYLES = {
   primary: "bg-primary text-white hover:bg-primary-hover",
   outline:
-    "border border-primary text-primary dark:border-white dark:text-gray-100 hover:bg-tag",
+    "border border-primary text-primary dark:border-white dark:text-gray-100 dark:hover:text-gray-600 hover:bg-tag",
 };
 
 export default function Button({ href, variant = "primary", children }) {
