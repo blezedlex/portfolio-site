@@ -42,7 +42,9 @@ export default function Contact() {
           className="mt-1 w-full border rounded-lg px-3 py-1 mt-4"
         />
         {errors.name && (
-          <p className="text-sm text-red-600 mt-1">{errors.name}</p>
+          <p className="text-sm text-red-600 dark:text-blue-300 mt-1">
+            {errors.name}
+          </p>
         )}
         <label htmlFor="email" className="block text-sm font-medium p-1">
           Email
@@ -56,7 +58,9 @@ export default function Contact() {
           className=" w-full border rounded-lg px-3 py-1 mt-3"
         />
         {errors.email && (
-          <p className="text-sm text-red-600 mt-1">{errors.email}</p>
+          <p className="text-sm text-red-600 dark:text-blue-300 mt-1">
+            {errors.email}
+          </p>
         )}
         <label htmlFor="message" className="block text-sm font-medium p-1 mt-4">
           Message
